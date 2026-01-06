@@ -65,4 +65,4 @@ def predict(img_path):
 
 
 if __name__ == "__main__":
-    predict("data/val/low/PrivateTest_95094.jpg")
+    predict("data/val/high/PrivateTest_134207.jpg")
